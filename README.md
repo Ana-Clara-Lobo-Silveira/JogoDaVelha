@@ -34,4 +34,4 @@ Certifique-se de ter o **Node.js** (versão 18 ou superior) instalado em sua má
 
 1. **Clonar o repositório:**
    ```bash
-   git clone https://github.com/seu-usuario/nome-do-repositorio.git
+   git clone https://github.com/Ana-Clara-Lobo-Silveira/JogoDaVelha.git
