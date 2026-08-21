@@ -1,0 +1,22 @@
+TESTE PARA VERIFICAR SE O COMPONENTE SQUARE ESTÁ FUNCIONANDO COMO ESPERADO----------------------
+-> Executar no App
+
+import Square from './components/Square/Square';
+
+export default function App() {
+  // Função temporária para testar a notificação de clique no console
+  function handleTesteClique() {
+    console.log('Square foi clicado com sucesso!');
+  }
+
+  return (
+    <main style={{ padding: '20px' }}>
+      <h1>Teste do Componente Square</h1>
+      {/* Teste 1: Casa preenchida com "X" */}
+      <Square value="X" onSquareClick={handleTesteClique} />
+      
+      {/* Teste 2: Casa vazia */}
+      <Square value={null} onSquareClick={handleTesteClique} />
+    </main>
+  );
+}
