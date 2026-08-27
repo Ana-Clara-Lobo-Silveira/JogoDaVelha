@@ -20,3 +20,27 @@ export default function App() {
     </main>
   );
 }
+------------------------------------------
+TESTE PARA VERIFICAR SE O COMPONENTE BOARD ESTÁ FUNCIONANDO COMO ESPERADO----------------------
+-> Executar no App
+import { Board } from './components/Board/Board';
+
+export default function App() {
+  // Simulamos um tabuleiro com algumas jogadas já feitas
+  const squaresSimulados = ['X', 'O', null, null, 'X', null, null, null, 'O'];
+
+  function handlePlaySimulado(nextSquares) {
+    console.log('Nova matriz de jogadas gerada:', nextSquares);
+  }
+
+  return (
+    <main style={{ padding: '20px' }}>
+      <h1>Teste do Componente Board</h1>
+      <Board 
+        xIsNext={true} 
+        squares={squaresSimulados} 
+        onPlay={handlePlaySimulado} 
+      />
+    </main>
+  );
+}
