@@ -1,0 +1,12 @@
+:root {
+  /* Paleta de Cores */
+  --color-primary: #965eff;
+  --color-secondary: #6c757d;
+  --color-bg: #f8f9fa;
+  --color-board-bg: #ffffff;
+  --color-text: #212529;
+  
+  /* Dimensões do Tabuleiro */
+  --square-size: 80px;
+  --border-radius: 8px;
+}
