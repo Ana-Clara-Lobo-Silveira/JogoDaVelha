@@ -3,7 +3,7 @@ import Board from '../Board/Board';
 import styles from './Game.module.css';
 
 function Game() {
-    // Estado que armazena o histórico com o tabuleiro inicial vazio
+    // Descobre a jogada atual e pega o tabuleiro referente
     const [history, setHistory] = useState([Array(9).fill(null)]);
 
     // Estado que indica a jogada que o usuário está visualizando
@@ -27,11 +27,11 @@ function Game() {
         setCurrentMove(nextMove);
     }
 
-    // Gera os botões da lista de histórico
+    // Gera os botões da lista de histórico do jogo
     const moves = history.map((squares, move) => {
         const description = move > 0
             ? `Ir para a jogada #${move}`
-            : 'Ir para o início do jogo';
+            : 'Reiniciar';
 
         //Retorna o item da lista para montar o array base para os botôes de histórico.
         return (
@@ -47,6 +47,7 @@ return (
       <div className="row g-4 justify-content-center align-items-start">
         {/* Em telas pequenas ocupa 12 colunas, em médias (md) ocupa 6 */}
         <div className="col-12 col-md-6 d-flex flex-column align-items-center">
+          {/* PROPS ENVIADAS PARA O BOARD */}
           <Board xIsNext={xIsNext} squares={currentSquares} onPlay={handlePlay} />
         </div>
         

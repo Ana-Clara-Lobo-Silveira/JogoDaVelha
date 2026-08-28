@@ -114,3 +114,8 @@ function calculateWinner(squares) {
   }
   return null;
 }
+
+---------------------------------------------------------------------------------------------------
+ERROS DURANTE O PROJETO
+- Problemas co importação e exportação de uma função para outra
+- Tentei separar o winner do board, mas são necessarios exportar variaveis especificas dentro da função
