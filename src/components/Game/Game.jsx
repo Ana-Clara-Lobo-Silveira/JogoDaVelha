@@ -42,24 +42,25 @@ function Game() {
     });
 
     //Retorna o componente completo.
-return (
+return ( 
+
+  <div>
     <div className={styles.game}>
-      <div>
-        <div>
-          {/* PROPS ENVIADAS PARA O BOARD */}
+      
+      <div className={styles.game__content}> 
+        
+        <div className={styles.game__board}>
           <Board xIsNext={xIsNext} squares={currentSquares} onPlay={handlePlay} />
         </div>
-        
-        <div>
-          <aside className={styles.game__info}>
-            <h2>Histórico de Jogadas</h2>
-            <ol >
-              {moves}
-            </ol>
-          </aside>
+
+        <div className={styles.game__info}>
+          <h2>Histórico</h2>
+          <ol>{moves}</ol>
         </div>
+
       </div>
-    </div>
+    </div></div>
+
   );
 }
 export default Game

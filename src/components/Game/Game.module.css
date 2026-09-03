@@ -1,12 +1,12 @@
+
 .game {
   width: 100%;
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 1.5rem;
+  background-color: var(--color-bg);
 }
-
 /* Elemento: Conteúdo responsivo */
 .game__content {
   display: flex;
@@ -19,6 +19,7 @@
 .game__board {
   display: flex;
   justify-content: center;
+  width: 100%;
 }
 
 /* Elemento: Painel de Informações/Histórico */
@@ -26,10 +27,18 @@
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  width: 100%;
+  color: var(--color-text);
+}
+.game__info button{
+  border: none;
+  border-radius: 5px;
+  background-color: var(--color-text);
+  color: var(--color-text-info);
 }
 
 /* Regras de Layout em Desktop (Divisão em colunas) */
-@media (min-width: 400px) {
+@media (min-width: 768px) {
   .game__content {
     flex-direction: row;
     align-items: flex-start;
