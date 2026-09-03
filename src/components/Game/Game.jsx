@@ -43,18 +43,17 @@ function Game() {
 
     //Retorna o componente completo.
 return (
-    <div className="container my-4">
-      <div className="row g-4 justify-content-center align-items-start">
-        {/* Em telas pequenas ocupa 12 colunas, em médias (md) ocupa 6 */}
-        <div className="col-12 col-md-6 d-flex flex-column align-items-center">
+    <div className={styles.game}>
+      <div>
+        <div>
           {/* PROPS ENVIADAS PARA O BOARD */}
           <Board xIsNext={xIsNext} squares={currentSquares} onPlay={handlePlay} />
         </div>
         
-        <div className="col-12 col-md-4">
-          <aside className={`p-3 rounded border ${styles.game__info}`}>
-            <h2 className="h5 mb-3">Histórico de Jogadas</h2>
-            <ol className="list-unstyled d-flex flex-column gap-2">
+        <div>
+          <aside className={styles.game__info}>
+            <h2>Histórico de Jogadas</h2>
+            <ol >
               {moves}
             </ol>
           </aside>
