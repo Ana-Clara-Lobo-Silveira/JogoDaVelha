@@ -119,3 +119,8 @@ function calculateWinner(squares) {
 ERROS DURANTE O PROJETO
 - Problemas co importação e exportação de uma função para outra
 - Tentei separar o winner do board, mas são necessarios exportar variaveis especificas dentro da função
+---------------------------------------------------------------------------------------------------
+Terminar o css básico
+Adicionar o placar
+Adicionar os Alerts
+--> Proposta:Fazer um alert inicial que indica que o placar considera o ganho de 5 partidas, depois o jogo abre normalmente. O placar vai atualizando e mostra um alert com o vencedor da partida. Ademais gostaria de por a opção de tema Claro e tema Escuro.

@@ -10,4 +10,11 @@
   font-weight: bold;
   border-radius: 8px;
   cursor: pointer;
+  border-style: none;
+  background-color: var(--color-bg-sq);
+
+}
+.squares span{
+  color: var(--color-text);
+  font-size: 4rem;
 }

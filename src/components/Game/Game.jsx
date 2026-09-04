@@ -30,7 +30,7 @@ function Game() {
     // Gera os botões da lista de histórico do jogo
     const moves = history.map((squares, move) => {
         const description = move > 0
-            ? `Ir para a jogada #${move}`
+            ? `Ir para a jogada ${move}`
             : 'Reiniciar';
 
         //Retorna o item da lista para montar o array base para os botôes de histórico.

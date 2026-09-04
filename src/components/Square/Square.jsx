@@ -7,7 +7,7 @@ function Square({ value, onSquareClick }) {
         // A função de callback funciona como um indicador ao componente pai de que ele foi acionado.
         // Botão renderizado na tela, o valor recebido ficará dinâmico como texto desse botão. A função de onClick também foi implementada para que seja possível executar a ação.
         <button className={styles.squares} onClick={onSquareClick}>
-            {value}
+            <span>{value}</span>
         </button>
     );
 }

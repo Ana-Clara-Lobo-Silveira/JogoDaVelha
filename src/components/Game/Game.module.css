@@ -32,9 +32,12 @@
 }
 .game__info button{
   border: none;
+  padding: 5px;
+  margin-bottom: 5px;
   border-radius: 5px;
   background-color: var(--color-text);
   color: var(--color-text-info);
+  cursor: pointer;
 }
 
 /* Regras de Layout em Desktop (Divisão em colunas) */
