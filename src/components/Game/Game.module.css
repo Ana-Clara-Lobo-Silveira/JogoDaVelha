@@ -11,7 +11,7 @@
 .game__content {
   display: flex;
   padding: 4rem;
-  flex-direction: column;
+  align-content: center;
   gap: 1.5rem;
   width: 70%;
   border-radius: 15px;
@@ -21,7 +21,9 @@
 /* Elemento: Seção do Tabuleiro */
 .game__board {
   display: flex;
-  justify-content: center;
+  flex-direction: column; 
+  align-items: center;
+  gap: 1rem;
   width: 100%;
 }
 
@@ -62,6 +64,17 @@
 .dark .game__info button {
   background-color: var(--color-text-dark);
   color: var(--color-bg-dark);
+}
+.status {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  align-items: center;
+  width: 100%; /* Preenche os 300px da game__board */
+  padding: 0.5rem 1rem;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: var(--color-text);
 }
 /* Regras de Layout em Desktop (Divisão em colunas) */
 @media (min-width: 768px) {
