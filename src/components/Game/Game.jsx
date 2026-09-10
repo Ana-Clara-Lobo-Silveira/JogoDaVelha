@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { useState} from 'react';
 import Board from '../Board/Board';
 import styles from './Game.module.css';
 
 function Game() {
+    const [Dark, setDark] = useState(false);
     // Descobre a jogada atual e pega o tabuleiro referente
     const [history, setHistory] = useState([Array(9).fill(null)]);
 
@@ -14,6 +15,7 @@ function Game() {
 
     // Recupera o estado das casas no turno atual
     const currentSquares = history[currentMove];
+    function aTheme(){setDark(!Dark)};
 
     // Adiciona a nova jogada ao histórico e atualiza a exibição
     function handlePlay(nextSquares) {
@@ -45,8 +47,8 @@ function Game() {
 return ( 
 
   <div>
-    <div className={styles.game}>
-      
+    <div className={`${styles.game} ${Dark ? styles.dark : styles.light}`} >
+       
       <div className={styles.game__content}> 
         
         <div className={styles.game__board}>
@@ -54,6 +56,7 @@ return (
         </div>
 
         <div className={styles.game__info}>
+        <button onClick={aTheme}> {Dark ? 'Tema Claro' : 'Tema Escuro'}</button>
           <h2>Histórico</h2>
           <ol>{moves}</ol>
         </div>

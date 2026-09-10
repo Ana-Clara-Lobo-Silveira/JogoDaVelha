@@ -1,9 +1,15 @@
 :root {
+  /* Tema Claro (Light) */
+  --color-bg-light: #b190ff;
+  --color-text-light: #470099;
+  --color-text-info-light: #ffffff;
 
-  --color-bg: #cbceff;
-  --color-text: #470099;
-  --color-text-info: #ffffff;
-  --color-bg-sq: #f5f5f5;;
+  /* Tema Escuro (Dark) */
+  --color-bg-dark: #470099;
+  --color-text-dark: #ffffff;
+  --color-text-info-dark: #b190ff;
+  
+  --color-bg-content: #a374f0;
 }
 *{
     padding: 0;

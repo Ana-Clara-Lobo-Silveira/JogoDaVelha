@@ -1,20 +1,34 @@
+/* src/components/Square/Square.module.css */
 
-.squares{
- width: 100%;
+.squares {
+  width: 100%;
   aspect-ratio: 1 / 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  
-  font-size: 2rem;
   font-weight: bold;
   border-radius: 8px;
   cursor: pointer;
   border-style: none;
-  background-color: var(--color-bg-sq);
-
+  transition: background-color 0.3s ease, color 0.3s ease; /* Animação suave na troca */
 }
-.squares span{
-  color: var(--color-text);
+
+.squares span {
   font-size: 4rem;
+}
+
+:global(.light) .squares {
+  background-color: var(--color-bg-sq-light);
+}
+
+:global(.light) .squares span {
+  color: var(--color-text-light);
+}
+
+:global(.dark) .squares {
+  background-color: var(--color-bg-sq-dark);
+}
+
+:global(.dark) .squares span {
+  color: var(--color-text-dark);
 }
